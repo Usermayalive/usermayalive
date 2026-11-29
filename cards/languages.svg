@@ -32,51 +32,51 @@
         <rect x="52" y="175" width="32" height="32" rx="5" fill="#3572A5"/>
         <text x="68" y="196" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Py</text>
         <text x="52" y="237" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">Python</text>
-        <text x="52" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">39% of public code</text>
+        <text x="52" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">41% of public code</text>
         <rect x="52" y="279" width="208" height="2" fill="#d5dae5"/>
-        <rect x="52" y="278" width="81.67537577777595" height="4" rx="1" fill="#3572A5" class="grow" style="animation-delay:0.4s"/>
+        <rect x="52" y="278" width="85.55151228773335" height="4" rx="1" fill="#3572A5" class="grow" style="animation-delay:0.4s"/>
       </g><g class="in" style="animation-delay:0.18s">
         <rect x="300" y="175" width="32" height="32" rx="5" fill="#f1e05a"/>
         <text x="316" y="196" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#3b3200">JS</text>
         <text x="300" y="237" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">JavaScript</text>
-        <text x="300" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">24% of public code</text>
+        <text x="300" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">23% of public code</text>
         <rect x="300" y="279" width="208" height="2" fill="#d5dae5"/>
-        <rect x="300" y="278" width="49.4117575105142" height="4" rx="1" fill="#f1e05a" class="grow" style="animation-delay:0.48000000000000004s"/>
+        <rect x="300" y="278" width="47.037397742854125" height="4" rx="1" fill="#f1e05a" class="grow" style="animation-delay:0.48000000000000004s"/>
       </g><g class="in" style="animation-delay:0.26s">
         <rect x="548" y="175" width="32" height="32" rx="5" fill="#b07219"/>
         <text x="564" y="196" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">J</text>
         <text x="548" y="237" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">Java</text>
-        <text x="548" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">18% of public code</text>
+        <text x="548" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">17% of public code</text>
         <rect x="548" y="279" width="208" height="2" fill="#d5dae5"/>
-        <rect x="548" y="278" width="37.25852354252115" height="4" rx="1" fill="#b07219" class="grow" style="animation-delay:0.56s"/>
+        <rect x="548" y="278" width="35.46815736736631" height="4" rx="1" fill="#b07219" class="grow" style="animation-delay:0.56s"/>
       </g><g class="in" style="animation-delay:0.33999999999999997s">
         <rect x="796" y="175" width="32" height="32" rx="5" fill="#3178c6"/>
         <text x="812" y="196" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">TS</text>
         <text x="796" y="237" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">TypeScript</text>
-        <text x="796" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">7% of public code</text>
+        <text x="796" y="261" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">6% of public code</text>
         <rect x="796" y="279" width="208" height="2" fill="#d5dae5"/>
-        <rect x="796" y="278" width="13.635969718397405" height="4" rx="1" fill="#3178c6" class="grow" style="animation-delay:0.64s"/>
+        <rect x="796" y="278" width="12.98072692753929" height="4" rx="1" fill="#3178c6" class="grow" style="animation-delay:0.64s"/>
       </g><g class="in" style="animation-delay:0.42000000000000004s">
         <rect x="52" y="325" width="32" height="32" rx="5" fill="#663399"/>
         <text x="68" y="346" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#fff">CSS</text>
         <text x="52" y="387" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">CSS</text>
         <text x="52" y="411" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">4% of public code</text>
         <rect x="52" y="429" width="208" height="2" fill="#d5dae5"/>
-        <rect x="52" y="428" width="7.801681784348063" height="4" rx="1" fill="#663399" class="grow" style="animation-delay:0.72s"/>
+        <rect x="52" y="428" width="7.426791266744015" height="4" rx="1" fill="#663399" class="grow" style="animation-delay:0.72s"/>
       </g><g class="in" style="animation-delay:0.5s">
-        <rect x="300" y="325" width="32" height="32" rx="5" fill="#e34c26"/>
-        <text x="316" y="346" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">5</text>
-        <text x="300" y="387" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">HTML</text>
+        <rect x="300" y="325" width="32" height="32" rx="5" fill="#8b93a7"/>
+        <text x="316" y="346" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Te</text>
+        <text x="300" y="387" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">TeX</text>
         <text x="300" y="411" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">3% of public code</text>
         <rect x="300" y="429" width="208" height="2" fill="#d5dae5"/>
-        <rect x="300" y="428" width="6.455562924869707" height="4" rx="1" fill="#e34c26" class="grow" style="animation-delay:0.8s"/>
+        <rect x="300" y="428" width="6.9433080898639385" height="4" rx="1" fill="#8b93a7" class="grow" style="animation-delay:0.8s"/>
       </g><g class="in" style="animation-delay:0.58s">
-        <rect x="548" y="325" width="32" height="32" rx="5" fill="#8b93a7"/>
-        <text x="564" y="346" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Te</text>
-        <text x="548" y="387" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">TeX</text>
+        <rect x="548" y="325" width="32" height="32" rx="5" fill="#e34c26"/>
+        <text x="564" y="346" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">5</text>
+        <text x="548" y="387" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:16px">HTML</text>
         <text x="548" y="411" style="font-family:'Courier Prime','Courier New',Courier,monospace;font-size:11px;fill:#5b6475">3% of public code</text>
         <rect x="548" y="429" width="208" height="2" fill="#d5dae5"/>
-        <rect x="548" y="428" width="5.692693099729276" height="4" rx="1" fill="#8b93a7" class="grow" style="animation-delay:0.88s"/>
+        <rect x="548" y="428" width="6.145356818900959" height="4" rx="1" fill="#e34c26" class="grow" style="animation-delay:0.88s"/>
       </g><g class="in" style="animation-delay:0.66s">
         <rect x="796" y="325" width="32" height="32" rx="5" fill="#336790"/>
         <text x="812" y="346" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#fff">SQL</text>
