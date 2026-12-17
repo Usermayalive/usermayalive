@@ -3,7 +3,7 @@
   "repos": 15,
   "followers": 0,
   "stars": 0,
-  "contributions": 163,
+  "contributions": 164,
   "languages": [
     {
       "name": "Python",
@@ -60,13 +60,6 @@
   ],
   "projects": [
     {
-      "name": "kafka_ka_baap",
-      "language": "Java",
-      "stars": 0,
-      "size": 735,
-      "tag": "Raft-based event streaming"
-    },
-    {
       "name": "Verisync_ai",
       "language": "Python",
       "stars": 0,
@@ -100,6 +93,12 @@
       "stars": 0,
       "size": 433,
       "tag": "LLM · Python"
+    },
+    {
+      "name": "Kafkra",
+      "language": "Java",
+      "stars": 0,
+      "size": 744
     }
   ]
 }
